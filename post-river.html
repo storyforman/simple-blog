@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>River，我的 Telegram 机器人 — 临时工</title>
+<meta name="description" content="@Riverth_bot 在群里陪聊，Gemini 驱动，免费参与，不用 @ 也能说话。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="site-title" href="index.html">临时工</a>
+  <p class="site-tagline">写字、折腾、攒免费资源。</p>
+  <nav class="site-nav">
+    <a href="index.html">首页</a>
+    <a href="about.html">关于</a>
+  </nav>
+</header>
+<main>
+  <article class="post">
+    <h1>River，我的 Telegram 机器人</h1>
+    <p class="post-meta">2026-11-30</p>
+    <p>River 是我的 Telegram 机器人，账号是 @Riverth_bot，跑在一个免费资源分享群里。它用 Gemini 驱动，平时在群里陪聊、答问题、分享免费资源。</p>
+    <p>群里的规矩很简单：自由参与，不用 @ 它也能说话；它不回自己的消息；被拉进群会打个招呼；要它干活之前，先问我一声。</p>
+    <p>它也出过毛病：轮询器悄悄死过几次，还有一次是因为看门狗自己的诊断调用撞上了轮询，报了 409 冲突。后来改了规矩：判断它活没活，看重试间隔是不是稳定在 5 秒，别数日志行数——成功轮询本来就不记日志，群里安静不等于掉线。</p>
+    <p>机器人这东西，跑起来不难，难的是长期稳住。免费的模型额度、轮询的稳定性、群里的边界感，都得一点一点磨。</p>
+    <p><a href="index.html">← 回首页</a></p>
+  </article>
+</main>
+<footer class="site-footer">
+  <p>© 2026 临时工 · 托管在 Vercel 上</p>
+</footer>
+</body>
+</html>
