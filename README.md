@@ -2,9 +2,10 @@
 
 全新的简单版个人博客：纯静态页面，托管在 Vercel 上。
 
-- 账号：Vercel storyforman-4062，团队 story（story-ce80），Hobby 免费计划
-- 仓库：GitHub robotnanzhang/simple-blog（公开）
+- 账号：GitHub @storyforman（storyforman@gmail.com），密码在保险库
+- 仓库：GitHub storyforman/simple-blog（公开）
 - 部署：推到 GitHub main 分支，Vercel 自动发布
+- Vercel 项目：story-ce80/simple-blog（Hobby），线上地址 https://simple-blog-o8jio5ov6-story-ce80.vercel.app（项目域名 simple-blog-topaz-nine.vercel.app）
 
 ## 文件
 
